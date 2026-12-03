@@ -42,17 +42,20 @@ CIRCUIT DIAGRAM:
 a.   KVL:
 <img width="963" height="687" alt="Screenshot 2026-10-12 184321" src="https://github.com/user-attachments/assets/d8c0c8cc-d04c-4a62-b21f-d151a4113284" />
 b.  KCL:
+
 <img width="1152" height="620" alt="Screenshot 2026-10-12 184400" src="https://github.com/user-attachments/assets/47adb0c5-0e98-4fc2-8861-d689c99e2887" />
 Calculation:
 a.   KVL:
- <img width="1064" height="1503" alt="WhatsApp Image 2026-10-12 at 6 55 06 PM" src="https://github.com/user-attachments/assets/96f0dae0-6517-49aa-8b14-4e7ed27f5342" />
-b.  KCL:
-<img width="1098" height="1599" alt="WhatsApp Image 2026-10-12 at 6 55 06 PM (1)" src="https://github.com/user-attachments/assets/7aac24fd-7088-4f57-a7db-0a68ab8645f2" />
+   <img width="916" height="1520" alt="WhatsApp Image 2026-12-03 at 6 43 26 PM" src="https://github.com/user-attachments/assets/e5ed3f3e-a3e4-4fa3-bc04-c83a81f64d34" />
+b.   KCL:
+   <img width="916" height="1462" alt="WhatsApp Image 2026-12-03 at 6 43 27 PM" src="https://github.com/user-attachments/assets/5f9e8207-aba7-427b-a294-1beacdf3f147" />
 Tabulation:
 a.   KVL:
- <img width="1600" height="567" alt="WhatsApp Image 2026-10-12 at 8 00 22 PM (1)" src="https://github.com/user-attachments/assets/351d3fd1-ce37-4c61-adce-dbcf6993a988" />
+ <img width="1600" height="813" alt="WhatsApp Image 2026-12-03 at 6 43 27 PM (1)" src="https://github.com/user-attachments/assets/3e08b0d3-efed-4792-90ef-3c6665f3a990" />
+
 b.  KCL:
-<img width="1572" height="846" alt="WhatsApp Image 2026-10-12 at 8 00 23 PM" src="https://github.com/user-attachments/assets/18064210-98f0-469f-91bd-c1c6fc3fc6b9" />
+<img width="1600" height="716" alt="WhatsApp Image 2026-12-03 at 6 43 28 PM" src="https://github.com/user-attachments/assets/9f9750a0-2f02-4993-94bc-41a92fdf46f7" />
+
 RESULT:
 
 Thus, for the given circuit, Kirchhoff’s Laws, (a) KVL and (b) KCL are proved.
