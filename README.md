@@ -1,4 +1,9 @@
 # EXP-1
+NAME : SIDDHARTHA S
+
+REFERENCE NUMBER : 26015746
+
+
 EXPT NO: 1	VERIFICATION OF KIRCHHOFF’S LAWS
 AIM
 a.   To verify Kirchhoff’s Voltage Law (KVL) for the given circuit. 
